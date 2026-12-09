@@ -2,7 +2,6 @@
 
 **A High-Precision Pose Measurement and Environmental Reconstruction System via Ambiguity-Free Marker-Based Visual Metrology**
 
-Kang An, Yuan Rao, Junyu Dong, Sheng Chen, and Hao Fan
 
 ## Overview
 
